@@ -25,8 +25,8 @@ This page describes the compatibility requirements to run Polyconomy.
 
 * **"Will you support older Minecraft or Java versions?"**
 
-  Highly unlikely, read elaboration [here](https://github.com/ArcanePlugins/BlackWidow/wiki/Frequently-Asked-Questions#will-you-support-older-minecraft-or-java-versions).
+  Highly unlikely, read elaboration [here](https://github.com/ArcanePlugins/Polyconomy/wiki/Frequently-Asked-Questions#will-you-support-older-minecraft-or-java-versions).
 
 * **"Will you support BungeeCord, Velocity, Sponge, etc?"**
 
-  Likely, read elaboration [here](https://github.com/ArcanePlugins/BlackWidow/wiki/Frequently-Asked-Questions#will-you-support-bungeecord-velocity-sponge-etc).
+  Likely, read elaboration [here](https://github.com/ArcanePlugins/Polyconomy/wiki/Frequently-Asked-Questions#will-you-support-bungeecord-velocity-sponge-etc).
