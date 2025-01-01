@@ -1,3 +1,15 @@
-Welcome to the ArcaneEconomy wiki!
+# Welcome to Polyconomy
 
-**Work in Progress!**
+Polyconomy is a virtual economy system for Minecraft. Learn more [here](https://github.com/ArcanePlugins/Polyconomy/blob/master/README.md).
+
+Please navigate to a page on the sidebar if you wish to read the documentation.
+
+## Common Useful Pages
+
+- **[Requirements](https://github.com/ArcanePlugins/Polyconomy/wiki/Requirements):** Server software setup you need to run Polyconomy.
+- **[Frequently Asked Questions](https://github.com/ArcanePlugins/Polyconomy/wiki/Frequently-Asked-Questions):** Answers to common questions.
+
+## Other Things
+
+- **[Issue Tracker](https://github.com/ArcanePlugins/Polyconomy/issues):** Feature requests and bugs to be worked on.
+- **[Project Tracker](https://github.com/orgs/ArcanePlugins/projects/10/views/1):** A task list sorted by priority on what will be worked on.
