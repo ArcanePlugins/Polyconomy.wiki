@@ -14,10 +14,15 @@ This page helps you get started with using and understanding Polyconomy.
 
 - Download Polyconomy from your preferred official site e.g. Spigot / Hangar / GitHub.
 - Move the downloaded plugin JAR file into your `plugins/` directory.
+- **Install an Economy API.**
+  - **Vault API** currently has the widest plugin coverage. You can use [VaultUnlocked][vaultunlocked] (**RECOMMENDED**), OR (but not both), [Vault (legacy)][vaultlegacy]. Do not use both at the same time.
+  - You may also be interested in using [Treasury][treasury] (works alongside Vault legacy/unlocked, and does not replace them, separate entirely, quite niche at the moment).
 - Start up your server.
   - This will let Polyconomy do its first run and generate its default configs for you.
 
 # Post-Installation
+
+You can optionally modify the **currencies** and **default starting balance** ($50) on your Polyconomy installation by using the command `/eco currency` (read more [here][commands]).
 
 Optionally, configure Polyconomy to your desire in the `plugins/Polyconomy/` directory.
 
@@ -62,3 +67,7 @@ This page missing something? Please let us know any feedback so we can improve t
 
 [requirements]: https://github.com/ArcanePlugins/Polyconomy/wiki/Requirements
 [todo]: https://github.com/orgs/ArcanePlugins/projects/10
+[vaultlegacy]: https://www.spigotmc.org/resources/vault.34315/
+[vaultunlocked]: https://www.spigotmc.org/resources/vaultunlocked.117277/
+[treasury]: https://www.spigotmc.org/resources/treasury.99531/
+[commands]: https://github.com/ArcanePlugins/Polyconomy/wiki/Commands
