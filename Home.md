@@ -6,6 +6,7 @@ Please navigate to a page on the sidebar if you wish to read the documentation.
 
 ## Common Useful Pages
 
+- **_[Getting Started](https://github.com/ArcanePlugins/Polyconomy/wiki/Getting-Started)_**: All you need to know to get started!
 - **[Requirements](https://github.com/ArcanePlugins/Polyconomy/wiki/Requirements):** Server software setup you need to run Polyconomy.
 - **[Frequently Asked Questions](https://github.com/ArcanePlugins/Polyconomy/wiki/Frequently-Asked-Questions):** Answers to common questions.
 
