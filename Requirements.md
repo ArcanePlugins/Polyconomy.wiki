@@ -1,14 +1,17 @@
 > [!NOTE]  
-> This page is accurate as of `Polyconomy v0.4.1`.
+> This page is accurate as of `Polyconomy v0.7.1`.
 
 This page describes the compatibility requirements to run Polyconomy.
 
 ## Compatibility Table
 
+> [!WARNING]
+> 'Compatible' means that the plugin should work on these MC versions, but does not guarantee we can help you. It's much preferred you run the latest MC version that is 'Supported'. All 'Supported' versions are 'Compatible' and we are generally able to provide more help for issues encountered on these versions. This is set up due to old MC versions or server software causing difficult bugs to triage that are solved by you keeping up to date. :)
+
 | Server Software | Supported Versions | Compatible Versions | Minimum Java Version | Notes |
 | --- | --- | --- | --- | --- |
-| PaperMC | MC 1.21.3, 1.21.4 | MC 1.21.x | Java 21 | |
-| SpigotMC | MC 1.21.3, 1.21.4 | MC 1.21.x | Java 21 | No Paper API!¹ |
+| PaperMC | MC 1.21.5 | MC 1.21.x | Java 21 | |
+| SpigotMC | MC 1.21.5 | MC 1.21.x | Java 21 | No Paper API!¹ |
 
 > [!IMPORTANT]
 > Keep your software up-to-date. For instance, if you're experiencing issues on an old Paper build, we'll ask you to try with the latest.
