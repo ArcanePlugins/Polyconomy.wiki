@@ -1,5 +1,5 @@
 > [!NOTE]  
-> This page is accurate as of `Polyconomy v0.7.1`.
+> This page is accurate as of `Polyconomy v0.7.2`.
 
 This page describes the compatibility requirements to run Polyconomy.
 
